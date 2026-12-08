@@ -1,0 +1,19 @@
+{
+  "type": "Usage",
+  "dataset": {
+    "aggregation": {
+      "totalCost": {
+        "name": "PreTaxCost",
+        "function": "Sum"
+      }
+    },
+    "granularity": "None",
+    "grouping": [
+      {
+        "name": "ResourceGroup",
+        "type": "Dimension"
+      }
+    ]
+  },
+  "timeframe": "TheLastMonth"
+}

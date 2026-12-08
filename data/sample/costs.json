@@ -1,0 +1,35 @@
+
+[
+  {
+    "date": "2026-12-01",
+    "service_name": "Azure Blob Storage",
+    "resource_group": "rg-costvis-dev-gwc-001",
+    "resource_name": "stcostvis",
+    "cost": 0.12,
+    "currency": "EUR"
+  },
+  {
+    "date": "2026-12-02",
+    "service_name": "Azure Functions",
+    "resource_group": "rg-costvis-dev-gwc-001",
+    "resource_name": "costvis-functions",
+    "cost": 0.08,
+    "currency": "EUR"
+  },
+  {
+    "date": "2026-12-03",
+    "service_name": "Azure Storage",
+    "resource_group": "rg-costvis-dev-gwc-001",
+    "resource_name": "costvis-storage",
+    "cost": 0.15,
+    "currency": "EUR"
+  },
+  {
+    "date": "2026-12-04",
+    "service_name": "Azure Monitor",
+    "resource_group": "rg-costvis-dev-gwc-001",
+    "resource_name": "costvis-monitor",
+    "cost": 0.05,
+    "currency": "EUR"
+  }
+]

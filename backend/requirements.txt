@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+python-dotenv
+azure-identity
+azure-mgmt-resourcegraph
+azure-storage-blob
